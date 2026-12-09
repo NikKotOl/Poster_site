@@ -1,0 +1,18 @@
+name: kadr_nauki
+
+services:
+  db:
+    image: postgres:17
+    container_name: poster_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_passport
+      POSTGRES_DB: kadr_nauki_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - poster_data:/var/lib/postgresql/data
+
+volumes:
+  poster_data:
