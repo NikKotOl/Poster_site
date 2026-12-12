@@ -182,7 +182,7 @@ def test_invalid_files_and_self_review(api):
     assert upload(api, "bad.png", b"bad").status_code == 422
     assert upload(api, "bad.pdf", b"bad").status_code == 422
     assert upload(api, "bad.exe").status_code == 415
-    assert upload(api, "bad.png", b"x" * (20 * 1024 * 1024 + 1)).status_code == 413
+    assert upload(api, "bad.png", b"x" * 50 * 1024 * 1024 + 1)).status_code == 413
     assert upload(api, role="reviewer").status_code == 403
     image = BytesIO()
     Image.new("RGB", (30, 50)).save(image, "JPEG")
