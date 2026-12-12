@@ -11,7 +11,7 @@ from PIL import Image, ImageOps
 from app.core.config import settings
 from app.models import FileFormat
 
-MAX_SIZE = 20 * 1024 * 1024
+MAX_SIZE = 50 * 1024 * 1024
 PREVIEW_SIZE = 800
 pdf_lock = Lock()
 MIME = {
@@ -55,7 +55,7 @@ def save_files(upload: UploadFile) -> tuple[str, str, FileFormat]:
     fmt = FileFormat("jpg" if extension == "jpeg" else extension)
     data = upload.file.read(MAX_SIZE + 1)
     if len(data) > MAX_SIZE:
-        raise HTTPException(413, "Файл больше 20 МБ")
+        raise HTTPException(413, "Файл больше 50 МБ")
     try:
         preview = pdf_preview(data) if fmt == FileFormat.PDF else image_preview(data, fmt)
     except (
