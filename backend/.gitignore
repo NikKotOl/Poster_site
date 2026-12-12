@@ -1,0 +1,5 @@
+uploads/
+.venv/
+.env.local
+.pytest_cache/
+.ruff_cache/
