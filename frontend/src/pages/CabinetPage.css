@@ -1,0 +1,39 @@
+.cabinet-page {
+    padding: 28px 0 48px;
+}
+
+.cabinet-subtitle {
+    font-size: 18px;
+    color: var(--text);
+    margin: -8px 0 36px;
+}
+
+.cabinet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.cabinet-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 240px;
+    text-decoration: none;
+    color: var(--text);
+    text-align: center;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+    .cabinet-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+    }
+
+.cabinet-card-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}

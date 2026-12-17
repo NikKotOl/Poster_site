@@ -1,0 +1,168 @@
+.home {
+    padding-bottom: 48px;
+}
+
+.home__title {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 40px 0 8px;
+    color: #555;
+}
+
+.home__title-accent {
+    color: var(--accent);
+}
+
+.home__subtitle {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0 0 28px;
+    color: #444;
+}
+
+.home__filters {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.home__search {
+    position: relative;
+    flex: 1;
+    min-width: 320px;
+}
+
+.home__search-input {
+    padding-left: 36px;
+    font-size: 13px;
+}
+
+.home__search-btn {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #555;
+    cursor: pointer;
+}
+
+.home__chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.chip {
+    padding: 6px 20px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.chip-idle {
+    background: #fff;
+    color: #333;
+    border: 1px solid #9aa4b2;
+}
+
+.home__heading {
+    font-size: 30px;
+    font-weight: 700;
+    color: #555;
+    margin: 28px 0 20px;
+}
+
+.home__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.home__more {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.poster-card {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: box-shadow 0.2s;
+}
+
+    .poster-card:hover {
+        box-shadow: 0 6px 20px rgba(58, 150, 255, 0.25);
+    }
+
+.poster-card__preview {
+    width: 120px;
+    height: 180px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    object-fit: cover;
+    background: var(--accent-light);
+}
+
+.poster-card__preview--empty {
+    background: #d9d9d9;
+}
+
+.poster-card__body {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.poster-card__title {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.poster-card__authors {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.poster-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.poster-card__section {
+    background: var(--accent-light);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 12px;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.poster-card__comments {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px;
+    color: var(--muted);
+    white-space: nowrap;
+}

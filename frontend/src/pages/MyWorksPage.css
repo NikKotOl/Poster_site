@@ -1,0 +1,58 @@
+.myworks-page {
+    padding: 28px 0 48px;
+}
+
+.myworks-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.myworks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.myworks-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 24px;
+    background: var(--white);
+    border: 1px solid #222;
+    border-radius: 20px;
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color 0.2s;
+}
+
+    .myworks-item.clickable:hover {
+        border-color: var(--accent);
+    }
+
+.myworks-info h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.myworks-meta {
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.myworks-empty {
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.myworks-empty p {
+    margin: 0 0 18px;
+    font-size: 18px;
+
+}

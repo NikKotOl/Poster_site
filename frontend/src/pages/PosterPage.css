@@ -1,0 +1,134 @@
+.poster-page {
+    padding: 24px 0 48px;
+}
+
+.poster-page__status {
+    margin-top: 40px;
+}
+
+.poster-page__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    text-decoration: none;
+    color: #444;
+}
+
+.poster-page__grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.poster-page__preview-card {
+    grid-row: 1 / span 2;
+    padding: 20px;
+}
+
+.poster-page__preview {
+    display: block;
+    width: 100%;
+    border: 1px solid #ccc;
+    object-fit: contain;
+    background: #fff;
+}
+
+.poster-page__preview--empty {
+    aspect-ratio: 3 / 4;
+    background: #d9d9d9;
+}
+
+.poster-page__info {
+    padding: 20px 24px;
+}
+
+    .poster-page__info .page-title {
+        font-size: 24px;
+        font-weight: 500;
+        margin-bottom: 12px;
+    }
+
+.poster-page__meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.poster-page__subtitle {
+    margin: 16px 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.poster-page__abstract,
+.poster-page__keywords {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.poster-page__actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+    .poster-page__actions .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        padding: 8px 20px;
+    }
+
+.poster-page__comments {
+    padding: 20px 24px;
+}
+
+.poster-page__comments-title {
+    margin: 0 0 16px;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.comment {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.comment__avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border: 1px solid #555;
+    border-radius: 50%;
+}
+
+.comment__head {
+    display: flex;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.comment__text {
+    font-size: 12px;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 8px;
+}
